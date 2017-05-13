@@ -13,7 +13,7 @@ Drag&Drop the mod dll file into the Mods folder within the Hacknet steam folder
 ### I got an error `Impossible to load mod <hacknet-steam-dir>\Mods\<mod>.dll : An attempt...`
 Right click the mod dll and go into properties. Then click on the "unblock" checkbox. It should work perfectly now.
 
-### How to create new mods?
+### How do I create new mods?
 Take a look at the TemplateMod from the github, you should have a basic example of how it works. Better documentation might come later.
 
 ### What skills do I need?
