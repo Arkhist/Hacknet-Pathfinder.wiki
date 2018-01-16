@@ -20,4 +20,4 @@ Take a look at the TemplateMod from the github, you should have a basic example 
 Basic C# programming knowledge, as well as a C# IDE
 
 ### Where do I find documentation
-At https://spartan322.github.io/Hacknet-Pathfinder/
+At https://arkhist.github.io/Hacknet-Pathfinder
