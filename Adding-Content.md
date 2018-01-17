@@ -19,11 +19,11 @@ will register a command that is called 'hello_cmd' that will say hello in the te
 
 You can also assign other methods with the same parameter order to this so:
 
-``cs
+```cs
 bool HelloCmd(OS os, List<string> args) { os.write("hello"); return false; }
 /* irrelevant stuff */
 Command.Handler.RegisterCommand("hello_cmd", HelloCmd, "says hello", true);
-``
+```
 
 which will do the exact same thing.
 
